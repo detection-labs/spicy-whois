@@ -190,6 +190,14 @@ Always read a value alongside `query_type` — the same column carries different
 
 
 
+## Testing on the Zeek 7.0 floor
+
+Build and run the btest suite in a pinned `zeek/zeek` container (podman by default):
+
+```bash
+testing/floor/btest-floor.sh .
+```
+
 ## Protocol Reference
 
 - [RFC 3912 - WHOIS Protocol Specification](https://datatracker.ietf.org/doc/html/rfc3912)
