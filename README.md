@@ -27,7 +27,7 @@ The analyzer logs the fields below; it raises no notices.
 
 ## Requires
 
-- Zeek 7.0.0 (bundled with Spicy 1.11.0) minimum
+- Zeek 8.0.6 (bundled with Spicy 1.14.0) minimum
 - C++ toolchain and libpcap headers are required to build the analyzer:
   * `gcc g++ make cmake libpcap-dev`
   * As with any zkg Spicy analyzer, the code is Spicy source and compiled at install time
@@ -190,7 +190,7 @@ Always read a value alongside `query_type` — the same column carries different
 
 
 
-## Testing on the Zeek 7.0 floor
+## Testing on the Zeek 8.0.6 floor
 
 Build and run the btest suite in a pinned `zeek/zeek` container (podman by default):
 

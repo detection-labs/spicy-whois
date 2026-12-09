@@ -3,7 +3,7 @@
 # The official zeek/zeek image is runtime-only: it ships spicyz and the bundled
 # Spicy runtime but no C++ toolchain, so spicyz's JIT/AOT step (it shells out to
 # c++) fails on the bare image. We layer the minimal build deps on top.
-ARG ZEEK_VERSION=7.0.0
+ARG ZEEK_VERSION=8.0.6
 FROM docker.io/zeek/zeek:${ZEEK_VERSION}
 
 RUN apt-get update \

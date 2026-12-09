@@ -24,7 +24,7 @@ fi
 pkg="$(cd "$1" && pwd)"
 mode="${2:-test}"
 
-ZEEK_VERSION="${ZEEK_VERSION:-7.0.0}"
+ZEEK_VERSION="${ZEEK_VERSION:-8.0.6}"
 ENGINE="${ENGINE:-podman}"
 
 name="$(basename "$pkg")"            # e.g. spicy-whois
