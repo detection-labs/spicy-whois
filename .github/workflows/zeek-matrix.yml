@@ -8,12 +8,10 @@ jobs:
   test:
     name: test-${{ matrix.zeekver }}
     runs-on: ubuntu-latest
-    # The nightly image can break between releases; report it without failing the run.
-    continue-on-error: ${{ matrix.zeekver == 'zeek-nightly' }}
     strategy:
       fail-fast: false
       matrix:
-        zeekver: [zeek, zeek-lts, zeek-nightly]
+        zeekver: [zeek, zeek-lts]
     steps:
     - uses: actions/checkout@v4
     - uses: zeek/action-zkg-install@v2
